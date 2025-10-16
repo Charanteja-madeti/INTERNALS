@@ -1,13 +1,12 @@
-import React from "react";
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { BrowserRouter as Router, Route, Switch } from "react-router-dom";
 import StudentForm from "./StudentForm";
 
 function App() {
   return (
     <Router>
-      <Routes>
-        <Route path="/studentform" element={<StudentForm />} />
-      </Routes>
+      <Switch>
+        <Route path="/studentform" component={StudentForm} />
+      </Switch>
     </Router>
   );
 }
